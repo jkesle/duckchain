@@ -145,6 +145,7 @@ impl ClapPlugin for Duckchain {
         ClapFeature::Utility
     ];
 }
+
 nih_export_clap!(Duckchain);
 nih_export_vst3!(Duckchain);
 
