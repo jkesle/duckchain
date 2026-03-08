@@ -1,0 +1,15 @@
+[package]
+name = "duckchain"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = [".", "xtask"]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+clap-wrapper = "0.2.1"
+nih_plug = { git = "https://github.com/robbert-vdh/nih-plug.git" }
+nih_plug_vizia = { git = "https://github.com/robbert-vdh/nih-plug.git" } 
